@@ -2,6 +2,7 @@ CREATE DATABASE IF NOT EXISTS inventory;
 
 -- Debezium needs global replication privileges to read the MySQL binary log.
 GRANT REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'debezium'@'%';
+GRANT RELOAD ON *.* TO 'debezium'@'%';
 FLUSH PRIVILEGES;
 
 USE inventory;
