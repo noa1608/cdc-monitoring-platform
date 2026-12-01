@@ -1,0 +1,11 @@
+{
+  "name": "cdc-consumer",
+  "version": "1.0.0",
+  "description": "Consume Debezium CDC events and expose Prometheus metrics",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "kafkajs": "2.2.4",
+    "prom-client": "15.1.3"
+  }
+}
